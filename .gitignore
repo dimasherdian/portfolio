@@ -141,3 +141,33 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Security & Private Data
+.env
+.env.*
+!.env.example
+public/CV_Dimas_Privat.pdf
+public/CV_Private.pdf
+*.pdf
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build Outputs
+dist/
+.astro/
+.next/
+out/
+build/
+.npm
+.eslintcache
+.vercel/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+

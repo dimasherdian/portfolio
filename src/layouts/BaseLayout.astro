@@ -1,0 +1,22 @@
+---
+import '../styles/global.css';
+import { Navbar } from '../components/Navbar';
+const pathname = new URL(Astro.request.url).pathname;
+const isHome = pathname === '/' || pathname === '';
+const { title = "Portofolio Blog" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Dimas Herdiansyah - Software Engineer" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <Navbar client:load alwaysSticky={!isHome} />
+    <slot />
+  </body>
+</html>

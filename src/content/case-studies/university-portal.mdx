@@ -1,0 +1,21 @@
+---
+title: "University Portal Re-architecture"
+description: "Architected a hybrid rendering solution (Island Architecture) for the Cakrawala University website using Astro.js and Strapi."
+techStack: ["Astro.js", "React.js", "TypeScript", "Strapi", "GraphQL"]
+githubLink: "https://github.com/dimasherdian/university-portal"
+status: "Published"
+---
+
+# University Portal Re-architecture
+
+## Overview
+This project involved a complete re-architecture of the legacy Cakrawala University portal. The primary goal was to improve Core Web Vitals and empower non-technical stakeholders to independently manage website content.
+
+## Technical Implementation
+- **Island Architecture**: Migrated from a monolithic React SPA to Astro.js, utilizing partial hydration for interactive components (React) while keeping static content (like news and directories) as zero-JS HTML.
+- **Headless CMS**: Integrated Strapi via GraphQL to decouple the content management from the presentation layer.
+- **Strict Typing**: Enforced strict static typing using TypeScript interfaces for all GraphQL payloads.
+
+## Outcomes
+- Achieved a 95+ score on Lighthouse Performance, significantly improving SEO and reducing bounce rates.
+- Engineered robust fallback mechanisms and graceful degradation for older browsers.
