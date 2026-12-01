@@ -1,4 +1,5 @@
-import { ArrowLeft, Github } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
+import { SkillIcon } from "./SkillIcons";
 import { ImageWithFallback } from "./ImageWithFallback";
 import { allProjects } from "./projectData";
 
@@ -96,7 +97,7 @@ export function ProjectDetailPage({ id }: { id?: string }) {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <Github size={16} /> <span className="text-sm font-medium">View Repository</span>
+          <SkillIcon name="GitHub" /> <span className="text-sm font-medium">View Repository</span>
         </a>
       </div>
 

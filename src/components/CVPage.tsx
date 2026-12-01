@@ -1,5 +1,3 @@
-import { ExternalLink, Github, Linkedin, Mail, MapPin } from "lucide-react";
-
 export function CVPage() {
   return (
     <div className="mx-auto max-w-4xl px-6 py-12 md:px-10 md:py-20 text-left" style={{ color: "var(--ink)", fontFamily: "var(--font-body)" }}>
@@ -8,10 +6,10 @@ export function CVPage() {
         <h1 className="text-4xl md:text-5xl font-bold uppercase tracking-tight mb-3">
           DIMAS HERDIANSYAH
         </h1>
-        <p className="text-[0.95rem] mb-1">
+        <p className="text-[0.95rem] mb-1 break-words">
           |{" "}
-          <a href="https://www.linkedin.com/in/dimasherdiansyah/" target="_blank" rel="noreferrer" className="hover:underline">https://www.linkedin.com/in/dimasherdiansyah/</a> |{" "}
-          <a href="https://dimas-herdiansyah-portofolio.lovable.app/" target="_blank" rel="noreferrer" className="hover:underline">https://dimas-herdiansyah-portofolio.lovable.app/</a>
+          <a href="https://www.linkedin.com/in/dimasherdiansyah/" target="_blank" rel="noopener noreferrer" className="hover:underline">https://www.linkedin.com/in/dimasherdiansyah/</a> |{" "}
+          <a href="https://dimas-herdiansyah-portofolio.lovable.app/" target="_blank" rel="noopener noreferrer" className="hover:underline">https://dimas-herdiansyah-portofolio.lovable.app/</a>
         </p>
         <p className="text-[0.95rem]">
           Kota Depok, Jawa Barat 16425, Indonesia

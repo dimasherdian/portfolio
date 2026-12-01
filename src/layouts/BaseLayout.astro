@@ -1,22 +1,41 @@
 ---
 import '../styles/global.css';
 import { Navbar } from '../components/Navbar';
+
 const pathname = new URL(Astro.request.url).pathname;
 const isHome = pathname === '/' || pathname === '';
-const { title = "Portofolio Blog" } = Astro.props;
+const { title = "Dimas Herdiansyah - Fullstack Developer" } = Astro.props;
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="description" content="Dimas Herdiansyah - Software Engineer" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Dimas Herdiansyah - Fullstack Developer | Web Architecture & Headless CMS Specialist" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
     <title>{title}</title>
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          if (saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+          } else {
+            document.documentElement.removeAttribute('data-theme');
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body>
-    <Navbar client:load alwaysSticky={!isHome} />
+  <body class="paper-grain">
+    <Navbar client:load alwaysSticky={!isHome} isHome={isHome} />
     <slot />
   </body>
 </html>

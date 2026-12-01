@@ -1,17 +1,19 @@
-import { z, defineCollection } from 'astro:content';
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
 
 const caseStudiesCollection = defineCollection({
-  type: 'content',
+  loader: glob({ pattern: '**/*.mdx', base: './src/content/case-studies' }),
   schema: z.object({
     title: z.string(),
     description: z.string(),
     techStack: z.array(z.string()),
     githubLink: z.string().optional(),
     status: z.enum(['Draft', 'Published']),
-    // Add more fields as needed for the portfolio
   }),
 });
 
 export const collections = {
   'case-studies': caseStudiesCollection,
 };
+

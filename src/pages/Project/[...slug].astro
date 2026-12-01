@@ -1,12 +1,12 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { ProjectDetailPage } from '../../components/ProjectDetailPage';
-import { getCollection } from "astro:content";
+import { getCollection } from 'astro:content';
 
 export async function getStaticPaths() {
-  const caseStudies = await getCollection("case-studies");
+  const caseStudies = await getCollection('case-studies');
   return caseStudies.map((entry) => ({
-    params: { slug: entry.slug },
+    params: { slug: entry.id },
     props: { entry },
   }));
 }
@@ -15,5 +15,5 @@ const { entry } = Astro.props;
 ---
 
 <BaseLayout title={`Dimas Herdiansyah - ${entry.data.title}`}>
-  <ProjectDetailPage id={entry.slug} client:load />
+  <ProjectDetailPage id={entry.id} client:load />
 </BaseLayout>
